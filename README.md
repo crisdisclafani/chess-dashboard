@@ -33,6 +33,16 @@ Tutto in italiano, ora di Roma. In assenza di rete la pagina usa l'ultimo archiv
 
 Grafici: Chart.js, incluso nel repo. Caratteri: Outfit e Fraunces (SIL Open Font License).
 
+## Pubblicazione
+
+I file sono sulla radice di `main`, pronti per GitHub Pages. Il token disponibile a questo agente non ha il permesso di amministrazione e non può attivare Pages da solo (l'API risponde 403).
+
+In **Settings → Pages** scegli **Deploy from a branch**, branch `main`, cartella `/ (root)`, e salva:
+
+https://github.com/crisdisclafani/chess-dashboard/settings/pages
+
+Il sito esce su https://crisdisclafani.github.io/chess-dashboard/
+
 ## PWA
 
 `manifest.webmanifest`, icone e `sw.js`. Su Android si installa dal browser. Su iPhone: Condividi → Aggiungi a Home.
