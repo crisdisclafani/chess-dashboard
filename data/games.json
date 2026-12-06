@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-06T12:37:10.601Z",
+  "generatedAt": "2026-12-06T14:42:25.892Z",
   "games": [
     {
       "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
@@ -231,6 +231,27 @@
       },
       "eco": "A40",
       "openingUrl": "https://www.chess.com/openings/Queens-Pawn-Opening-Mikenas-Defense",
+      "accuracy": null
+    },
+    {
+      "uuid": "a2be033a-f182-11f1-b9f8-a6615201000f",
+      "url": "https://www.chess.com/game/live/188879375494",
+      "endTime": 1796567913,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "win",
+      "opponentResult": "resigned",
+      "myRating": 312,
+      "opponent": {
+        "username": "nooob671",
+        "rating": 182
+      },
+      "eco": "A00",
+      "openingUrl": "https://www.chess.com/openings/Mieses-Opening-1...d5",
       "accuracy": null
     }
   ]
