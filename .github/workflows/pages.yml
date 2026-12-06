@@ -32,6 +32,9 @@ jobs:
 
       - name: Configura Pages
         uses: actions/configure-pages@v5
+        with:
+          # Crea il sito Pages se non esiste ancora (serve pages: write sul token).
+          enablement: true
 
       - name: Carica il sito
         uses: actions/upload-pages-artifact@v3
