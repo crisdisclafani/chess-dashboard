@@ -1,0 +1,35 @@
+{
+  "username": "cdiscla",
+  "generatedAt": "2026-12-06T12:37:10.601Z",
+  "player": {
+    "username": "cdiscla",
+    "name": "Cris Di Sclafani",
+    "avatar": null,
+    "url": "https://www.chess.com/member/cdiscla",
+    "country": "Italia",
+    "countryCode": "IT",
+    "joined": 1796414704,
+    "league": "Wood",
+    "followers": 0,
+    "title": null
+  },
+  "stats": {
+    "chess_rapid": {
+      "last": {
+        "rating": 288,
+        "date": 1796559537,
+        "rd": 106
+      },
+      "best": {
+        "rating": 557,
+        "date": 1796487083,
+        "game": "https://www.chess.com/game/live/188801690548"
+      },
+      "record": {
+        "win": 5,
+        "loss": 6,
+        "draw": 0
+      }
+    }
+  }
+}

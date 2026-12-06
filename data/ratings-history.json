@@ -1,0 +1,19 @@
+{
+  "username": "cdiscla",
+  "snapshots": [
+    {
+      "at": "2026-12-06T12:37:10.601Z",
+      "bullet": null,
+      "blitz": null,
+      "rapid": {
+        "rating": 288,
+        "rd": 106,
+        "best": 557,
+        "win": 5,
+        "loss": 6,
+        "draw": 0
+      },
+      "daily": null
+    }
+  ]
+}

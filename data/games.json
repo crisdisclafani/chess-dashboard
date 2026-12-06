@@ -1,0 +1,237 @@
+{
+  "username": "cdiscla",
+  "generatedAt": "2026-12-06T12:37:10.601Z",
+  "games": [
+    {
+      "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
+      "url": "https://www.chess.com/game/live/188801690548",
+      "endTime": 1796487083,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "win",
+      "opponentResult": "abandoned",
+      "myRating": 557,
+      "opponent": {
+        "username": "albheiri",
+        "rating": 293
+      },
+      "eco": "A40",
+      "openingUrl": "https://www.chess.com/openings/Queens-Pawn-Opening-Mikenas-Defense-2.d5",
+      "accuracy": null
+    },
+    {
+      "uuid": "a3e125ce-f0c9-11f1-aaa1-70a42501000f",
+      "url": "https://www.chess.com/game/live/188804158514",
+      "endTime": 1796489023,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "checkmated",
+      "opponentResult": "win",
+      "myRating": 420,
+      "opponent": {
+        "username": "Nakulgaur_19",
+        "rating": 547
+      },
+      "eco": "B00",
+      "openingUrl": "https://www.chess.com/openings/Owens-Defense-2.d4-Bb7",
+      "accuracy": null
+    },
+    {
+      "uuid": "accd8230-f0cc-11f1-a318-bc853001000f",
+      "url": "https://www.chess.com/game/live/188805775158",
+      "endTime": 1796490519,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "checkmated",
+      "opponentResult": "win",
+      "myRating": 326,
+      "opponent": {
+        "username": "AE281214",
+        "rating": 463
+      },
+      "eco": "C46",
+      "openingUrl": "https://www.chess.com/openings/Three-Knights-Opening",
+      "accuracy": null
+    },
+    {
+      "uuid": "bea21b1c-f0ce-11f1-b839-734f5801000f",
+      "url": "https://www.chess.com/game/live/188806876136",
+      "endTime": 1796490853,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "resigned",
+      "opponentResult": "win",
+      "myRating": 243,
+      "opponent": {
+        "username": "EconomicSentiment",
+        "rating": 314
+      },
+      "eco": "D00",
+      "openingUrl": "https://www.chess.com/openings/Queens-Pawn-Opening-Chigorin-Variation-2...e6",
+      "accuracy": null
+    },
+    {
+      "uuid": "f81845ac-f0d0-11f1-aaa1-70a42501000f",
+      "url": "https://www.chess.com/game/live/188808059220",
+      "endTime": 1796492264,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "resigned",
+      "opponentResult": "win",
+      "myRating": 174,
+      "opponent": {
+        "username": "Ranaa2002",
+        "rating": 227
+      },
+      "eco": "A00",
+      "openingUrl": "https://www.chess.com/openings/Van-t-Kruijs-Opening-1...e5",
+      "accuracy": null
+    },
+    {
+      "uuid": "bc30d051-f0d2-11f1-b9f8-a6615201000f",
+      "url": "https://www.chess.com/game/live/188809004346",
+      "endTime": 1796493016,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "win",
+      "opponentResult": "checkmated",
+      "myRating": 229,
+      "opponent": {
+        "username": "Frankobeans0429",
+        "rating": 163
+      },
+      "eco": "C40",
+      "openingUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-Kings-Knight-Variation",
+      "accuracy": null
+    },
+    {
+      "uuid": "7c5b5284-f0e6-11f1-a361-a8d58a01000f",
+      "url": "https://www.chess.com/game/live/188819122008",
+      "endTime": 1796501336,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "win",
+      "opponentResult": "checkmated",
+      "myRating": 275,
+      "opponent": {
+        "username": "RealMemorial",
+        "rating": 201
+      },
+      "eco": "D00",
+      "openingUrl": "https://www.chess.com/openings/Queens-Pawn-Opening-Chigorin-Variation",
+      "accuracy": null
+    },
+    {
+      "uuid": "d98e391e-f0fb-11f1-9e43-40d72e01000f",
+      "url": "https://www.chess.com/game/live/188828811658",
+      "endTime": 1796510640,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "win",
+      "opponentResult": "checkmated",
+      "myRating": 314,
+      "opponent": {
+        "username": "lorenzo21214",
+        "rating": 239
+      },
+      "eco": "C45",
+      "openingUrl": "https://www.chess.com/openings/Scotch-Game",
+      "accuracy": null
+    },
+    {
+      "uuid": "026d3742-f147-11f1-9cd8-c2087401000f",
+      "url": "https://www.chess.com/game/live/188852643818",
+      "endTime": 1796542751,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "win",
+      "opponentResult": "resigned",
+      "myRating": 350,
+      "opponent": {
+        "username": "PromptDrummer",
+        "rating": 292
+      },
+      "eco": "A40",
+      "openingUrl": "https://www.chess.com/openings/Englund-Gambit",
+      "accuracy": null
+    },
+    {
+      "uuid": "9e46bfd0-f16a-11f1-aaa1-70a42501000f",
+      "url": "https://www.chess.com/game/live/188867144126",
+      "endTime": 1796558112,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "resigned",
+      "opponentResult": "win",
+      "myRating": 322,
+      "opponent": {
+        "username": "Sertacumutbaysu",
+        "rating": 467
+      },
+      "eco": "C42",
+      "openingUrl": "https://www.chess.com/openings/Petrovs-Defense-3.d3-Nc6",
+      "accuracy": null
+    },
+    {
+      "uuid": "d39480a7-f16d-11f1-8c94-91998401000f",
+      "url": "https://www.chess.com/game/live/188868676868",
+      "endTime": 1796559537,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "checkmated",
+      "opponentResult": "win",
+      "myRating": 288,
+      "opponent": {
+        "username": "mttron",
+        "rating": 310
+      },
+      "eco": "A40",
+      "openingUrl": "https://www.chess.com/openings/Queens-Pawn-Opening-Mikenas-Defense",
+      "accuracy": null
+    }
+  ]
+}

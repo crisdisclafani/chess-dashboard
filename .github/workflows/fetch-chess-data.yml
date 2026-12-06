@@ -1,0 +1,44 @@
+name: Aggiorna dati Chess.com
+
+on:
+  schedule:
+    # Ogni ora, minuto 0. GitHub esegue i cron in UTC.
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+# Il token del workflow deve poter scrivere i JSON su main.
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    name: Scarica e committa
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Scarica i dati pubblici
+        run: node scripts/fetch-chess-data.mjs
+
+      - name: Commit solo se i dati sono cambiati
+        run: |
+          if [ -z "$(git status --porcelain -- data)" ]; then
+            echo "Nessun cambiamento nei dati."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "chore: aggiorna dati Chess.com"
+          git push
