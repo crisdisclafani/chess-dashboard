@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-07T15:32:04.888Z",
+  "generatedAt": "2026-12-07T20:08:40.909Z",
   "games": [
     {
       "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
@@ -588,6 +588,48 @@
       },
       "eco": "C40",
       "openingUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-Kings-Knight-Variation",
+      "accuracy": null
+    },
+    {
+      "uuid": "11435d80-f257-11f1-aaa1-70a42501000f",
+      "url": "https://www.chess.com/game/live/188970356120",
+      "endTime": 1796659158,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "win",
+      "opponentResult": "resigned",
+      "myRating": 168,
+      "opponent": {
+        "username": "Davicrucs",
+        "rating": 164
+      },
+      "eco": "A40",
+      "openingUrl": "https://www.chess.com/openings/Englund-Gambit",
+      "accuracy": null
+    },
+    {
+      "uuid": "a2d07f5a-f259-11f1-87cf-51212801000f",
+      "url": "https://www.chess.com/game/live/188971922530",
+      "endTime": 1796660761,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "win",
+      "opponentResult": "checkmated",
+      "myRating": 180,
+      "opponent": {
+        "username": "IncrementalReporter",
+        "rating": 150
+      },
+      "eco": "A20",
+      "openingUrl": "https://www.chess.com/openings/English-Opening-Kings-English-Variation",
       "accuracy": null
     }
   ]
