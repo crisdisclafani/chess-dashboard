@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-07T01:04:36.863Z",
+  "generatedAt": "2026-12-07T15:32:04.888Z",
   "games": [
     {
       "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
@@ -546,6 +546,48 @@
       },
       "eco": "A45",
       "openingUrl": "https://www.chess.com/openings/Indian-Game-2.c3-d5-3.Nf3",
+      "accuracy": null
+    },
+    {
+      "uuid": "c2295537-f250-11f1-829d-3041fe01000f",
+      "url": "https://www.chess.com/game/live/188966517862",
+      "endTime": 1796656591,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "win",
+      "opponentResult": "resigned",
+      "myRating": 141,
+      "opponent": {
+        "username": "ZoZookhs5",
+        "rating": 100
+      },
+      "eco": "A40",
+      "openingUrl": "https://www.chess.com/openings/Queens-Pawn-Opening-Polish-Defense-2.e4",
+      "accuracy": null
+    },
+    {
+      "uuid": "8b432776-f252-11f1-aaa1-70a42501000f",
+      "url": "https://www.chess.com/game/live/188967593756",
+      "endTime": 1796657452,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "win",
+      "opponentResult": "resigned",
+      "myRating": 154,
+      "opponent": {
+        "username": "TT-Spidozni_yebok",
+        "rating": 120
+      },
+      "eco": "C40",
+      "openingUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-Kings-Knight-Variation",
       "accuracy": null
     }
   ]
