@@ -70,6 +70,20 @@
         "draw": 0
       },
       "daily": null
+    },
+    {
+      "at": "2026-12-08T19:24:38.734Z",
+      "bullet": null,
+      "blitz": null,
+      "rapid": {
+        "rating": 188,
+        "rd": 63,
+        "best": 557,
+        "win": 14,
+        "loss": 19,
+        "draw": 0
+      },
+      "daily": null
     }
   ]
 }

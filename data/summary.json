@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-07T20:08:40.909Z",
+  "generatedAt": "2026-12-08T19:24:38.734Z",
   "player": {
     "username": "cdiscla",
     "name": "Cris Di Sclafani",
@@ -16,9 +16,9 @@
   "stats": {
     "chess_rapid": {
       "last": {
-        "rating": 180,
-        "date": 1796660761,
-        "rd": 66
+        "rating": 188,
+        "date": 1796757820,
+        "rd": 63
       },
       "best": {
         "rating": 557,
@@ -26,8 +26,8 @@
         "game": "https://www.chess.com/game/live/188801690548"
       },
       "record": {
-        "win": 12,
-        "loss": 18,
+        "win": 14,
+        "loss": 19,
         "draw": 0
       }
     }

@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-07T20:08:40.909Z",
+  "generatedAt": "2026-12-08T19:24:38.734Z",
   "games": [
     {
       "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
@@ -630,6 +630,69 @@
       },
       "eco": "A20",
       "openingUrl": "https://www.chess.com/openings/English-Opening-Kings-English-Variation",
+      "accuracy": null
+    },
+    {
+      "uuid": "12bc094d-f27e-11f1-b9f8-a6615201000f",
+      "url": "https://www.chess.com/game/live/188993003134",
+      "endTime": 1796676721,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "resigned",
+      "opponentResult": "win",
+      "myRating": 167,
+      "opponent": {
+        "username": "mohamed12345676",
+        "rating": 178
+      },
+      "eco": "D00",
+      "openingUrl": "https://www.chess.com/openings/Queens-Pawn-Opening-1...d5",
+      "accuracy": null
+    },
+    {
+      "uuid": "a0c521fe-f282-11f1-87cf-51212801000f",
+      "url": "https://www.chess.com/game/live/188995291302",
+      "endTime": 1796678438,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "win",
+      "opponentResult": "checkmated",
+      "myRating": 179,
+      "opponent": {
+        "username": "Ash_r76",
+        "rating": 156
+      },
+      "eco": "C44",
+      "openingUrl": "https://www.chess.com/openings/Ponziani-Opening-3...d6-4.d4",
+      "accuracy": null
+    },
+    {
+      "uuid": "d6ed9e5c-f33c-11f1-9cd8-c2087401000f",
+      "url": "https://www.chess.com/game/live/189077898998",
+      "endTime": 1796757820,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "win",
+      "opponentResult": "resigned",
+      "myRating": 188,
+      "opponent": {
+        "username": "Dihctactor",
+        "rating": 100
+      },
+      "eco": "A40",
+      "openingUrl": "https://www.chess.com/openings/Englund-Gambit",
       "accuracy": null
     }
   ]
