@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-09T22:13:56.190Z",
+  "generatedAt": "2026-12-10T11:28:00.450Z",
   "games": [
     {
       "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
@@ -1050,6 +1050,48 @@
       },
       "eco": "B01",
       "openingUrl": "https://www.chess.com/openings/Scandinavian-Defense",
+      "accuracy": null
+    },
+    {
+      "uuid": "aed5f37a-f489-11f1-8fb8-9f671601000f",
+      "url": "https://www.chess.com/game/live/189220824192",
+      "endTime": 1796901091,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "win",
+      "opponentResult": "abandoned",
+      "myRating": 196,
+      "opponent": {
+        "username": "Doingitnow",
+        "rating": 158
+      },
+      "eco": "C20",
+      "openingUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-1...e5",
+      "accuracy": null
+    },
+    {
+      "uuid": "a1984109-f48a-11f1-ac30-38c7bc01000f",
+      "url": "https://www.chess.com/game/live/189221278850",
+      "endTime": 1796901824,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "win",
+      "opponentResult": "checkmated",
+      "myRating": 204,
+      "opponent": {
+        "username": "IGot1MinuteOnChess",
+        "rating": 119
+      },
+      "eco": "C20",
+      "openingUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-1...e5",
       "accuracy": null
     }
   ]
