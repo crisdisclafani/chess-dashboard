@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-10T11:28:00.450Z",
+  "generatedAt": "2026-12-10T23:54:22.682Z",
   "games": [
     {
       "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
@@ -1089,6 +1089,48 @@
       "opponent": {
         "username": "IGot1MinuteOnChess",
         "rating": 119
+      },
+      "eco": "C20",
+      "openingUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-1...e5",
+      "accuracy": null
+    },
+    {
+      "uuid": "6ee51c1b-f49c-11f1-9521-8dd04901000f",
+      "url": "https://www.chess.com/game/live/189230797500",
+      "endTime": 1796909422,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "black",
+      "result": "resigned",
+      "opponentResult": "win",
+      "myRating": 196,
+      "opponent": {
+        "username": "grand-regent-fishy",
+        "rating": 223
+      },
+      "eco": "A21",
+      "openingUrl": "https://www.chess.com/openings/English-Opening-Reversed-Sicilian-Variation-2...c5",
+      "accuracy": null
+    },
+    {
+      "uuid": "bc73891e-f4a7-11f1-8fb8-9f671601000f",
+      "url": "https://www.chess.com/game/live/189237759692",
+      "endTime": 1796913792,
+      "month": "2026-12",
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "color": "white",
+      "result": "resigned",
+      "opponentResult": "win",
+      "myRating": 188,
+      "opponent": {
+        "username": "locnie",
+        "rating": 246
       },
       "eco": "C20",
       "openingUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-1...e5",
