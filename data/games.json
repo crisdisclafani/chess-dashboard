@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-10T23:54:22.682Z",
+  "generatedAt": "2026-12-12T00:19:38.721Z",
   "games": [
     {
       "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
@@ -835,7 +835,7 @@
       "opponentResult": "resigned",
       "myRating": 174,
       "opponent": {
-        "username": "rustyT50",
+        "username": "ofcc_chase",
         "rating": 102
       },
       "eco": "D00",
