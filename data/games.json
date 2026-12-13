@@ -1,6 +1,6 @@
 {
   "username": "cdiscla",
-  "generatedAt": "2026-12-12T00:19:38.721Z",
+  "generatedAt": "2026-12-13T22:42:59.707Z",
   "games": [
     {
       "uuid": "203abd95-f0c5-11f1-9e43-40d72e01000f",
@@ -814,7 +814,7 @@
       "opponentResult": "abandoned",
       "myRating": 165,
       "opponent": {
-        "username": "Username987654444",
+        "username": "chessKing91782",
         "rating": 100
       },
       "eco": "A00",
